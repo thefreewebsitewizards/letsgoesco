@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | Elajah | Food & Travel⚡️</title>
+    <link rel="icon" href="logo.JPG" type="image/jpeg">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        richBlack: '#0f0f0f',
+                        offWhite: '#f9f9f7',
+                        softCream: '#f0efe9',
+                        warmSand: '#e3d5ca',
+                        accentRed: '#d93025',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <style>
+        body { animation: fadeIn 1s ease-in-out; }
+        @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+        .btn-pulse:hover { animation: pulse-red 1.5s infinite; }
+        @keyframes pulse-red {
+            0% { box-shadow: 0 0 0 0 rgba(217, 48, 37, 0.7); }
+            70% { box-shadow: 0 0 0 10px rgba(217, 48, 37, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(217, 48, 37, 0); }
+        }
+    </style>
+</head>
+<body class="bg-richBlack text-offWhite font-sans antialiased selection:bg-accentRed selection:text-white overflow-x-hidden">
+
+    <!-- Navigation -->
+    <header class="fixed w-full top-0 z-50 bg-richBlack/90 backdrop-blur-md border-b border-white/10 transition-all duration-300" id="navbar" data-aos="fade-down" data-aos-duration="1000">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-serif font-bold tracking-tighter hover:text-warmSand transition-colors flex items-center gap-3">
+                <img src="logo.JPG" alt="Logo" class="w-10 h-10 rounded-full object-cover border border-white/20">
+                <span>Elajah | Food & Travel⚡️</span>
+            </a>
+            
+            <nav class="hidden md:flex space-x-8 text-sm font-medium uppercase tracking-widest">
+                <a href="index.html" class="hover:text-accentRed transition-colors relative group">
+                    Home
+                    <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-accentRed transition-all duration-300 group-hover:w-full"></span>
+                </a>
+                <a href="about.html" class="text-accentRed transition-colors relative group">
+                    About
+                    <span class="absolute -bottom-1 left-0 w-full h-0.5 bg-accentRed transition-all duration-300"></span>
+                </a>
+                <a href="services.html" class="hover:text-accentRed transition-colors relative group">
+                    Services
+                    <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-accentRed transition-all duration-300 group-hover:w-full"></span>
+                </a>
+                <a href="book-me.html" class="hover:text-accentRed transition-colors relative group">
+                    Book Me
+                    <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-accentRed transition-all duration-300 group-hover:w-full"></span>
+                </a>
+                <a href="portfolio.html" class="hover:text-accentRed transition-colors relative group">
+                    Portfolio
+                    <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-accentRed transition-all duration-300 group-hover:w-full"></span>
+                </a>
+                <a href="shop.html" class="hover:text-accentRed transition-colors relative group">
+                    Shop
+                    <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-accentRed transition-all duration-300 group-hover:w-full"></span>
+                </a>
+                <a href="blog.html" class="hover:text-accentRed transition-colors relative group">
+                    Blog
+                    <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-accentRed transition-all duration-300 group-hover:w-full"></span>
+                </a>
+                <a href="#contact" class="hover:text-accentRed transition-colors relative group">
+                    Contact
+                    <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-accentRed transition-all duration-300 group-hover:w-full"></span>
+                </a>
+            </nav>
+
+            <button id="mobile-menu-btn" class="md:hidden focus:outline-none">
+                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+                </svg>
+            </button>
+        </div>
+
+        <div id="mobile-menu" class="hidden md:hidden bg-richBlack border-t border-white/10 absolute w-full transition-all duration-300 origin-top transform scale-y-0 opacity-0">
+            <nav class="flex flex-col p-6 space-y-4 text-center uppercase tracking-widest">
+                <a href="index.html" class="hover:text-accentRed transition-colors">Home</a>
+                <a href="about.html" class="text-accentRed transition-colors">About</a>
+                <a href="services.html" class="hover:text-accentRed transition-colors">Services</a>
+                <a href="book-me.html" class="hover:text-accentRed transition-colors">Book Me</a>
+                <a href="portfolio.html" class="hover:text-accentRed transition-colors">Portfolio</a>
+                <a href="shop.html" class="hover:text-accentRed transition-colors">Shop</a>
+                <a href="blog.html" class="hover:text-accentRed transition-colors">Blog</a>
+                <a href="#contact" class="hover:text-accentRed transition-colors">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="pt-32 pb-20">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row items-center gap-16">
+                <!-- Image -->
+                <div class="w-full md:w-1/2" data-aos="fade-right" data-aos-duration="1200">
+                    <div class="relative rounded-lg overflow-hidden shadow-2xl group">
+                        <img src="elajah.JPG" alt="Elajah Profile" class="w-full h-auto object-cover grayscale group-hover:grayscale-0 transition-all duration-700 transform group-hover:scale-105">
+                        <div class="absolute inset-0 border-2 border-warmSand/20 m-4 rounded-lg pointer-events-none group-hover:scale-95 transition-transform duration-700"></div>
+                    </div>
+                </div>
+                
+                <!-- Text -->
+                <div class="w-full md:w-1/2" data-aos="fade-left" data-aos-duration="1200" data-aos-delay="200">
+                    <h1 class="text-4xl md:text-5xl font-serif font-bold mb-8">Meet Elajah</h1>
+                    <div class="w-20 h-1 bg-accentRed mb-8" data-aos="zoom-in-left" data-aos-delay="400"></div>
+                    
+                    <div class="space-y-6">
+                        <p class="text-xl text-gray-300 leading-relaxed" data-aos="fade-up" data-aos-delay="400">
+                            Chicago-based food and travel creator bringing you a modern, cinematic look at the world's most vibrant cultures and cuisines.
+                        </p>
+                        <p class="text-gray-400 leading-relaxed" data-aos="fade-up" data-aos-delay="500">
+                            With a passion for storytelling and a keen eye for aesthetics, I explore the intersection of luxury and community. My mission is to showcase the beauty in every bite and every destination, inviting you to join the journey.
+                        </p>
+                        <p class="text-gray-400 mb-10 leading-relaxed" data-aos="fade-up" data-aos-delay="600">
+                            Whether it's uncovering hidden gems in the city or traveling to far-flung locales, "Let's Go Esco" is about experiencing life to the fullest.
+                        </p>
+                    </div>
+
+                    <div class="mt-10" data-aos="fade-up" data-aos-delay="700">
+                        <a href="book-me.html" class="btn-pulse inline-block bg-white text-richBlack hover:bg-warmSand font-bold py-3 px-8 rounded-full transition-colors uppercase tracking-wider transform hover:-translate-y-1 shadow-lg">
+                            Work With Me
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer id="contact" class="bg-richBlack pt-20 pb-10 border-t border-white/10">
+        <div class="container mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-12 mb-16">
+            <div data-aos="fade-up" data-aos-delay="0">
+                <h3 class="text-2xl font-serif font-bold mb-6">Elajah | Food & Travel⚡️</h3>
+                <p class="text-gray-400 mb-6">Modern, cinematic, warm, and community-driven.</p>
+                <div class="flex space-x-4">
+                    <a href="https://www.instagram.com/letsgoesco_/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-accentRed hover:text-white transition-all transform hover:-translate-y-1">
+                        <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                            <rect x="3" y="3" width="18" height="18" rx="5" ry="5"></rect>
+                            <circle cx="12" cy="12" r="4"></circle>
+                            <circle cx="17.5" cy="6.5" r="1"></circle>
+                        </svg>
+                    </a>
+                    <a href="https://www.youtube.com/@Letsgoesco_" target="_blank" rel="noopener noreferrer" aria-label="YouTube" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-accentRed hover:text-white transition-all transform hover:-translate-y-1">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+            
+            <div data-aos="fade-up" data-aos-delay="100">
+                <h4 class="text-xl font-bold mb-6 text-warmSand">Quick Links</h4>
+                <ul class="space-y-3 text-gray-400">
+                    <li><a href="about.html" class="hover:text-white transition-colors hover:translate-x-1 inline-block">About</a></li>
+                    <li><a href="services.html" class="hover:text-white transition-colors hover:translate-x-1 inline-block">Services</a></li>
+                    <li><a href="portfolio.html" class="hover:text-white transition-colors hover:translate-x-1 inline-block">Portfolio</a></li>
+                    <li><a href="shop.html" class="hover:text-white transition-colors hover:translate-x-1 inline-block">Shop</a></li>
+                </ul>
+            </div>
+
+            <div data-aos="fade-up" data-aos-delay="200">
+                <h4 class="text-xl font-bold mb-6 text-warmSand">Contact</h4>
+                <p class="text-gray-400 mb-4">For bookings and partnerships:</p>
+                <a href="mailto:elajahesco@gmail.com" class="text-xl font-bold hover:text-accentRed transition-colors">elajahesco@gmail.com</a>
+                <p class="text-gray-500 mt-4 text-sm">Media kit available upon request.</p>
+            </div>
+        </div>
+        
+        <div class="container mx-auto px-6 pt-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-center text-sm text-gray-500">
+            <p>&copy; 2025 Elajah | Food & Travel. All rights reserved.</p>
+            <div class="flex space-x-6 mt-4 md:mt-0">
+                <a href="legal.html" class="hover:text-white">Privacy Policy</a>
+                <a href="legal.html" class="hover:text-white">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
